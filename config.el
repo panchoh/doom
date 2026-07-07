@@ -50,10 +50,10 @@
 (setopt visible-bell t)
 
 ;; https://www.emacswiki.org/emacs/SmoothScrolling
-(setopt pixel-scroll-precision-large-scroll-height 40.0
-        pixel-scroll-precision-interpolate-page t
-        pixel-scroll-precision-use-momentum t)
-(pixel-scroll-precision-mode)
+;; (setopt pixel-scroll-precision-large-scroll-height 40.0
+;;         pixel-scroll-precision-interpolate-page t
+;;         pixel-scroll-precision-use-momentum t)
+;; (pixel-scroll-precision-mode)
 
 ;; https://www.gnu.org/software/emacs/manual/html_node/emacs/Sentences.html
 ;; https://www.gnu.org/software/emacs/manual/html_node/emacs/Fill-Commands.html

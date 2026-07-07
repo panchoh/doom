@@ -18,6 +18,6 @@ Don’t forget to check Doom Emacs’ author own
 ## Install
 
 ```sh
-git clone --depth=1 https://github.com/doomemacs/doomemacs.git ~/.config/emacs
-git clone https://github.com/panchoh/doom.git ~/.config/doom && doom sync --aot
+git clone --depth=1 https://github.com/doomemacs/core.git ~/.config/emacs
+git clone https://github.com/panchoh/doom.git ~/.config/doom && ~/.config/emacs/bin/doom sync --aot
 ```

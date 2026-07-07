@@ -39,7 +39,8 @@
        (popup
         +all
         +defaults)           ; tame sudden yet inevitable temporary windows
-       ;; smooth-scroll      ; So smooth you won't believe it's not butter
+       ;; (smooth-scroll
+       ;; +interpolate)      ; So smooth you won't believe it's not butter
        ;; tabs               ; a tab bar for Emacs
        unicode               ; extended unicode support for various languages
        (vc-gutter

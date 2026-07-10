@@ -165,6 +165,13 @@
           evil-vsplit-window-right t))
 
 
+(with-eval-after-load 'which-key
+  ;; https://github.com/justbur/emacs-which-key#evil-operators
+  ;; https://github.com/justbur/emacs-which-key/issues/345
+  ;; https://github.com/orgs/doomemacs/discussions/10
+  (setopt which-key-show-operator-state-maps t))
+
+
 ;; :tools magit
 (use-package magit-todos
   :after magit

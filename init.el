@@ -199,6 +199,7 @@
        ;; ocaml              ; an objective camel
        (org
         +hugo
+        +noter
         +pandoc
         +pomodoro
         +present

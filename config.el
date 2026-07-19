@@ -193,7 +193,7 @@
           magit-revision-show-gravatars '("^Author:     " . "^Commit:     ")
 
           ;; Tell magit where to look for local repos
-          magit-repository-directories '(("~/sandbox" . 2)
+          magit-repository-directories '(("~/sandbox" . 3)
                                          ("~/.config" . 1))))
 
 
@@ -204,7 +204,7 @@
           ;; M-x projectile-cleanup-known-projects
           projectile-auto-cleanup-known-projects t
           ;; projectile-project-search-path SPC p D
-          projectile-project-search-path '(("~/sandbox"  . 2)
+          projectile-project-search-path '(("~/sandbox"  . 3)
                                            ("~/.config"  . 1))))
 
 

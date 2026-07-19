@@ -70,6 +70,9 @@
 (setopt org-log-done 'time)
 ;; (setopt org-log-done-with-time nil)
 
+;; TODO: fix this on Doom Core
+(setopt org-download-screenshot-method "grim -g \"(slurp)\" %s")
+
 ;;; :ui doom-dashboard
 (setopt fancy-splash-image (file-name-concat doom-user-dir "pics/arrival_meme_vi_lowres.jpeg"))
 ;; Hide the banner, menu, benchmark and link to GitHub for as minimalistic a

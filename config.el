@@ -286,10 +286,6 @@
   "di"   #'doom/ediff-init-and-example
   )
 
-;; Workaround which-key not firing at startup
-;; https://github.com/orgs/doomemacs/discussions/122
-(which-key-mode +1)
-
 ;; TODO: this is needed for LSP-mode only, make its use conditional to featurep! lsp-mode or st.
 ;; https://github.com/oxalica/nil?tab=readme-ov-file#emacs-with-lsp-mode
 ;; SPC c f

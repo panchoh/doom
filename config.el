@@ -182,7 +182,14 @@
   (setopt magit-todos-keyword-suffix "\\(?:([^)]+)\\)?:?")                                  ; make colon optional
   (map! :map doom-leader-project-map :desc "List project todos" "t" #'magit-todos-list))  ; SPC p t
 
+
 (with-eval-after-load 'magit
+  ;; https://docs.magit.vc/magit/Worktree.html
+  (magit-add-section-hook 'magit-status-sections-hook
+                          #'magit-insert-worktrees
+                          #'magit-insert-stashes
+                          'append)
+
   ;; Enable granular diff-highlights for all hunks
   (setopt magit-diff-refine-hunk 'all
 

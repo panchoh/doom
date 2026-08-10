@@ -82,6 +82,9 @@
 ;; (remove-hook '+doom-dashboard-functions #'doom-dashboard-widget-loaded)
 ;; (remove-hook '+doom-dashboard-functions #'doom-dashboard-widget-footer)
 
+;; Desktop mode
+(add-hook 'doom-after-init-hook #'doom-load-session 99)
+
 ;; Disable smartparens
 ;; Seen on Discord on 2020-05-21, comment by hlissner
 ;; https://github.com/doomemacs/doomemacs/issues/3609

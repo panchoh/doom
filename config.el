@@ -83,7 +83,8 @@
 ;; (remove-hook '+doom-dashboard-functions #'doom-dashboard-widget-footer)
 
 ;; Desktop mode
-(add-hook 'doom-after-init-hook #'doom-load-session 99)
+;; The last symbol at the hook (#'doom-display-benchmark) is registered with 110
+(add-hook 'doom-after-init-hook #'doom-load-session 150)
 
 ;; Disable smartparens
 ;; Seen on Discord on 2020-05-21, comment by hlissner

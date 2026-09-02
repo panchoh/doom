@@ -223,6 +223,11 @@
   (add-to-list 'eshell-visual-commands "btop" t))
 
 
+;; https://github.com/orgs/doomemacs/discussions/109
+(use-package trailing-newline-indicator
+  :hook (doom-first-buffer . global-trailing-newline-indicator-mode))
+
+
 ;; https://github.com/gggion/ob-duckdb?tab=readme-ov-file#doom-emacs
 (use-package ob-duckdb)
 (with-eval-after-load 'org

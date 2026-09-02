@@ -64,6 +64,9 @@
   :recipe (:host github
            :repo "0WD0/majutsu"))
 
+;; https://github.com/orgs/doomemacs/discussions/109
+(package! trailing-newline-indicator)
+
 (package! ob-duckdb
   :pin "560507c85db252a01396e73b2cf719b5720e6bc1"
   :recipe (:host github
